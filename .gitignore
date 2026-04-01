@@ -30,3 +30,5 @@ __pycache__/
 skills/google-ads/config.yaml
 skills/google-ads/test_*.py
 skills/google-ads/scripts/__pycache__/
+secrets/
+import_secrets.sh
