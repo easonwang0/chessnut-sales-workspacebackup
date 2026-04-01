@@ -1,0 +1,32 @@
+# Credentials & secrets — never commit
+TOOLS.md
+credentials/
+*.env
+*.env.local
+*.env.production
+openclaw.json
+openclaw-*.json
+google-credentials.json
+google-ads.yaml
+google-*.json
+.meta_api_credentials
+.meta_api_credentials.backup
+
+# Logs
+logs/
+*.log
+
+# Media cache
+media/
+
+# Skill packages
+*.skill
+.env.chessnut
+shopify/
+__pycache__/
+*.pyc
+.clawhub/
+.openclaw/
+skills/google-ads/config.yaml
+skills/google-ads/test_*.py
+skills/google-ads/scripts/__pycache__/

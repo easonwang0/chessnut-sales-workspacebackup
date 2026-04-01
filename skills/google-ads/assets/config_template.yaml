@@ -1,0 +1,121 @@
+# Google Ads Skill Configuration
+# 复制此文件到 ~/.google-ads-config.yaml 并填写你的配置
+
+# Google Ads API 凭证配置
+google_ads:
+  # OAuth 2.0 客户端 ID
+  client_id: "YOUR_CLIENT_ID.apps.googleusercontent.com"
+  
+  # OAuth 2.0 客户端密钥
+  client_secret: "YOUR_CLIENT_SECRET"
+  
+  # 刷新令牌（从 OAuth 流程获取）
+  refresh_token: "YOUR_REFRESH_TOKEN"
+  
+  # 开发者令牌（在 Google Ads API 中申请）
+  developer_token: "YOUR_DEVELOPER_TOKEN"
+  
+  # 登录客户 ID（可以是 MCC 或子账户）
+  login_customer_id: "1234567890"
+  
+  # 可选：指定要管理的客户 ID（如果不同于 login_customer_id）
+  customer_id: "1234567890"
+
+# 报告配置
+reporting:
+  # 默认日期范围 (7d, 30d, 90d)
+  default_period: "30d"
+  
+  # 报告输出目录
+  output_dir: "./reports"
+  
+  # 启用自动生成图表
+  generate_charts: true
+  
+  # 图表格式 (png, svg)
+  chart_format: "png"
+
+# 监控配置
+monitoring:
+  # 启用定时监控
+  enabled: true
+  
+  # 检查间隔（分钟）
+  interval: 60
+  
+  # 异常检测阈值
+  thresholds:
+    # CTR 低于此值触发警报
+    ctr_min: 0.5
+    # CPC 高于此值触发警报
+    cpc_max: 10.0
+    # 花费高于此值触发警报
+    spend_max: 1000.0
+    # ROAS 低于此值触发警报
+    roas_min: 1.0
+  
+  # 启用趋势变化检测
+  detect_trends: true
+  # 趋势变化阈值（百分比）
+  trend_threshold: 20
+
+# 通知配置
+notifications:
+  # 启用通知
+  enabled: true
+  
+  # 通知渠道
+  channels:
+    # 控制台输出
+    - console
+    
+    # 可选：邮件通知
+    # - email
+    # smtp_host: "smtp.gmail.com"
+    # smtp_port: 587
+    # smtp_user: "your-email@gmail.com"
+    # smtp_password: "your-app-password"
+    # recipients:
+    #   - "recipient1@example.com"
+    
+    # 可选：Slack 通知
+    # - slack
+    # slack_webhook_url: "https://hooks.slack.com/services/xxx/xxx/xxx"
+    # slack_channel: "#ads-alerts"
+
+# 日志配置
+logging:
+  # 日志级别 (DEBUG, INFO, WARNING, ERROR)
+  level: "INFO"
+  
+  # 日志文件路径
+  file: "~/.google-ads.log"
+  
+  # 日志格式
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# 缓存配置
+caching:
+  # 启用缓存
+  enabled: true
+  
+  # 缓存目录
+  cache_dir: "./cache"
+  
+  # 缓存过期时间（秒）
+  expire_seconds: 3600
+
+# 代理配置（如需要）
+proxy:
+  # 是否使用代理
+  enabled: false
+  
+  # 代理地址
+  host: "proxy.example.com"
+  
+  # 代理端口
+  port: 8080
+  
+  # 可选：代理认证
+  # username: "proxy_user"
+  # password: "proxy_password"

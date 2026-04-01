@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "skills": {
+    "marketing-mode": {
+      "version": "1.0.0",
+      "installedAt": 1773646565252
+    },
+    "amazon-competitor-analyzer": {
+      "version": "0.1.6",
+      "installedAt": 1773646571496
+    },
+    "self-improving-agent": {
+      "version": "3.0.4",
+      "installedAt": 1773646576291
+    },
+    "summarize": {
+      "version": "1.0.0",
+      "installedAt": 1773646424477
+    },
+    "proactive-agent": {
+      "version": "3.1.0",
+      "installedAt": 1773646468063
+    },
+    "ontology": {
+      "version": "1.0.4",
+      "installedAt": 1773646491759
+    },
+    "skill-vetter": {
+      "version": "1.0.0",
+      "installedAt": 1773646506223
+    }
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "NA": {
+    "seller": [
+      {
+        "marketplace": {
+          "id": "A1AM78C64UM0Y8",
+          "countryCode": "MX",
+          "name": "Amazon.com.mx",
+          "defaultCurrencyCode": "MXN",
+          "defaultLanguageCode": "es_MX",
+          "domainName": "www.amazon.com.mx"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": true
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A1MQXOICRS2Z7M",
+          "countryCode": "CA",
+          "name": "Non-Amazon CA",
+          "defaultCurrencyCode": "CAD",
+          "defaultLanguageCode": "en_CA",
+          "domainName": "siprod.stores.amazon.ca"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A2EUQ1WTGCTBG2",
+          "countryCode": "CA",
+          "name": "Amazon.ca",
+          "defaultCurrencyCode": "CAD",
+          "defaultLanguageCode": "en_CA",
+          "domainName": "www.amazon.ca"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A2ZV50J4W1RKNI",
+          "countryCode": "US",
+          "name": "Non-Amazon US",
+          "defaultCurrencyCode": "USD",
+          "defaultLanguageCode": "en_US",
+          "domainName": "sim1.stores.amazon.com"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A3H6HPSLHAK3XG",
+          "countryCode": "MX",
+          "name": "Non-Amazon MX",
+          "defaultCurrencyCode": "MXN",
+          "defaultLanguageCode": "es_MX",
+          "domainName": "sidevo.stores.amazon.mx"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "AHRY1CZE9ZY4H",
+          "countryCode": "US",
+          "name": "Amazon.com Invoicing Shadow Marketplace",
+          "defaultCurrencyCode": "USD",
+          "defaultLanguageCode": "en_US",
+          "domainName": "invoicing-shadow-marketplace.amazon.com"
+        },
+        "storeName": "Invoicing_1367520_A3G2UY758R7TKI",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "ATVPDKIKX0DER",
+          "countryCode": "US",
+          "name": "Amazon.com",
+          "defaultCurrencyCode": "USD",
+          "defaultLanguageCode": "en_US",
+          "domainName": "www.amazon.com"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      }
+    ],
+    "inventory": {
+      "skus": 16,
+      "total_units": 1959,
+      "low_stock": 2
+    },
+    "financial": {
+      "shipments": 64,
+      "refunds": 16
+    }
+  },
+  "EU": {
+    "seller": [
+      {
+        "marketplace": {
+          "id": "A13V1IB3VIYZZH",
+          "countryCode": "FR",
+          "name": "Amazon.fr",
+          "defaultCurrencyCode": "EUR",
+          "defaultLanguageCode": "fr_FR",
+          "domainName": "www.amazon.fr"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A17E79C6D8DWNP",
+          "countryCode": "SA",
+          "name": "Amazon.sa",
+          "defaultCurrencyCode": "SAR",
+          "defaultLanguageCode": "en_AE",
+          "domainName": "www.amazon.sa"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A1805IZSGTT6HS",
+          "countryCode": "NL",
+          "name": "Amazon.nl",
+          "defaultCurrencyCode": "EUR",
+          "defaultLanguageCode": "nl_NL",
+          "domainName": "www.amazon.nl"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A1C3SOZRARQ6R3",
+          "countryCode": "PL",
+          "name": "Amazon.pl",
+          "defaultCurrencyCode": "PLN",
+          "defaultLanguageCode": "pl_PL",
+          "domainName": "www.amazon.pl"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A1F83G8C2ARO7P",
+          "countryCode": "GB",
+          "name": "Amazon.co.uk",
+          "defaultCurrencyCode": "GBP",
+          "defaultLanguageCode": "en_GB",
+          "domainName": "www.amazon.co.uk"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A1PA6795UKMFR9",
+          "countryCode": "DE",
+          "name": "Amazon.de",
+          "defaultCurrencyCode": "EUR",
+          "defaultLanguageCode": "de_DE",
+          "domainName": "www.amazon.de"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A1RKKUPIHCS9HS",
+          "countryCode": "ES",
+          "name": "Amazon.es",
+          "defaultCurrencyCode": "EUR",
+          "defaultLanguageCode": "es_ES",
+          "domainName": "www.amazon.es"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A1ZFFQZ3HTUKT9",
+          "countryCode": "FR",
+          "name": "Non-Amazon FR",
+          "defaultCurrencyCode": "EUR",
+          "defaultLanguageCode": "fr_FR",
+          "domainName": "si-prod-fr-marketplace.stores.amazon.fr"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A28R8C7NBKEWEA",
+          "countryCode": "IE",
+          "name": "Amazon.ie",
+          "defaultCurrencyCode": "EUR",
+          "defaultLanguageCode": "en_IE",
+          "domainName": "www.amazon.ie"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A2NODRKZP88ZB9",
+          "countryCode": "SE",
+          "name": "Amazon.se",
+          "defaultCurrencyCode": "SEK",
+          "defaultLanguageCode": "sv_SE",
+          "domainName": "www.amazon.se"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A2VIGQ35RCS4UG",
+          "countryCode": "AE",
+          "name": "Amazon.ae",
+          "defaultCurrencyCode": "AED",
+          "defaultLanguageCode": "en_AE",
+          "domainName": "www.amazon.ae"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A33AVAJ2PDY3EV",
+          "countryCode": "TR",
+          "name": "Amazon.com.tr",
+          "defaultCurrencyCode": "TRY",
+          "defaultLanguageCode": "tr_TR",
+          "domainName": "www.amazon.com.tr"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A38D8NSA03LJTC",
+          "countryCode": "DE",
+          "name": "Non-Amazon DE",
+          "defaultCurrencyCode": "EUR",
+          "defaultLanguageCode": "de_DE",
+          "domainName": "si-prod-marketplace-de.stores.amazon.de"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "A62U237T8HV6N",
+          "countryCode": "IT",
+          "name": "Non-Amazon IT",
+          "defaultCurrencyCode": "EUR",
+          "defaultLanguageCode": "it_IT",
+          "domainName": "siprod.stores.amazon.it"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "AFQLKURYRPEL8",
+          "countryCode": "ES",
+          "name": "Non-Amazon ES",
+          "defaultCurrencyCode": "EUR",
+          "defaultLanguageCode": "es_ES",
+          "domainName": "siprod.stores.amazon.es"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "AMEN7PMS3EDWL",
+          "countryCode": "BE",
+          "name": "Amazon.com.be",
+          "defaultCurrencyCode": "EUR",
+          "defaultLanguageCode": "fr_BE",
+          "domainName": "www.amazon.com.be"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "APJ6JRA9NG5V4",
+          "countryCode": "IT",
+          "name": "Amazon.it",
+          "defaultCurrencyCode": "EUR",
+          "defaultLanguageCode": "it_IT",
+          "domainName": "www.amazon.it"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      },
+      {
+        "marketplace": {
+          "id": "AZMDEXL2RVFNN",
+          "countryCode": "GB",
+          "name": "Non-Amazon UK",
+          "defaultCurrencyCode": "GBP",
+          "defaultLanguageCode": "en_GB",
+          "domainName": "siprodukmarketplace.stores.amazon.co.uk"
+        },
+        "storeName": "Chessnut Official",
+        "participation": {
+          "isParticipating": true,
+          "hasSuspendedListings": false
+        }
+      }
+    ],
+    "inventory": {
+      "skus": 22,
+      "total_units": 1731,
+      "low_stock": 13
+    },
+    "financial": {
+      "shipments": 79,
+      "refunds": 11
+    }
+  }
+}
