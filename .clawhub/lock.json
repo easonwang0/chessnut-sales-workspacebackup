@@ -28,6 +28,14 @@
     "skill-vetter": {
       "version": "1.0.0",
       "installedAt": 1773646506223
+    },
+    "ppt-generator": {
+      "version": "1.0.0",
+      "installedAt": 1775730712331
+    },
+    "powerpoint-pptx": {
+      "version": "1.0.1",
+      "installedAt": 1775815325856
     }
   }
 }
